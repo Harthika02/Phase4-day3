@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="studentform">
+            <input type="text" id="name" placeholder="enter your name">
+            <span class="error" id="nameError"></span>
+
+            <input type="text" id="mail" placeholder="enter your mail">
+             <span class="error" id="emailError"></span>
+
+            <input type="text" id="password" placeholder="enter your password">
+            <span class="error" id="passwordError"></span>
+
+            <input type="number" id="mobile" placeholder="enter mobile number">
+            <span class="error" id="mobileError"></span>
+
+            <button id="submit">Register</button>
+
+        </form>
+         <p id="successMessage"></p>
+
+        <h2>Registered Students</h2>
+
+        <div id="studentList"></div>
+    </div>
+    <script src="script.js">
+    </script>
+</body>
+</html>
